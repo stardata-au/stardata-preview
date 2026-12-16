@@ -1,7 +1,7 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <a class="logo logo-light" href="{{ '/' | relative_url }}">{% include logo.html %}</a>
+      {% assign logo_variant = site.logo_reversed %}<a class="logo logo-light" href="{{ '/' | relative_url }}">{% include logo.html %}</a>{% assign logo_variant = "" %}
       <p>{{ site.tagline }}.</p>
       <p class="footer-partner">Telstra Gold Accredited Partner · Fortinet &amp; Cisco Meraki specialists</p>
     </div>
